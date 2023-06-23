@@ -1,0 +1,1 @@
+Please do not edit this wiki, all document should be committed into `./doc` directory
